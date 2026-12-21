@@ -79,16 +79,16 @@
     "facebook_post_id": null,
     "visual_credits": [
       {
+        "title": "File:Bull Island Sunrise Dublin Ireland Seascape Photography (201643101).jpeg",
+        "creator": "Giuseppe Milo",
+        "license": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/?curid=71466997"
+      },
+      {
         "title": "Original calm landscape",
         "creator": "Unlearn The Fear",
         "license": "Original project artwork",
         "source": "Generated locally by the Unlearn The Fear video pipeline"
-      },
-      {
-        "title": "File:Calm reflection - Flickr - Petersrockypics.jpg",
-        "creator": "Petersrockypics",
-        "license": "CC BY-SA 4.0",
-        "source": "https://commons.wikimedia.org/?curid=175420417"
       }
     ],
     "duration_seconds": 28.0
